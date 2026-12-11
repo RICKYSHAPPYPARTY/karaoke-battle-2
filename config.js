@@ -1,2 +1,4 @@
-NEXT_PUBLIC_SUPABASE_URL=https:"INSERISCI_PROJECT_URL"
-NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY="INSERISCI_PUBLISHABLE_KEY"
+window.KARAOKE_CONFIG = {
+  supabaseUrl: "https://xfluilchigmqdufmtgot.supabase.co",
+  supabaseAnonKey: "sb_publishable_lwylzJ_TMMYMgUo5LirbGw_a_YCma63"
+};
